@@ -13,7 +13,7 @@
     "watch": "node src/watcher.js",
     "backlog": "node src/backlog.js",
     "evidence": "node src/evidence.js",
-    "test": "node --test test/"
+    "test": "node --test test/*.test.js"
   },
   "devDependencies": {
     "playwright": "^1.64.1"
