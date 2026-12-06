@@ -1,0 +1,21 @@
+{
+  "name": "case-workflow-automation",
+  "version": "1.0.0",
+  "description": "Human-in-the-loop automation for a case-handling workflow: REST alert intake with run-to-run diffs, deadline reports, a case watcher that proposes the next SOP step and waits for approval, backlog grouping and Playwright evidence capture. Runs against a mock platform with fictional data.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "mock": "node src/mock-platform/server.js",
+    "intake": "node src/intake.js",
+    "watch": "node src/watcher.js",
+    "backlog": "node src/backlog.js",
+    "evidence": "node src/evidence.js",
+    "test": "node --test test/"
+  },
+  "devDependencies": {
+    "playwright": "^1.64.1"
+  }
+}
